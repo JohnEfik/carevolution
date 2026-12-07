@@ -25,12 +25,12 @@ export type IllustrationKey =
   | "hero"
   | "belong"
   | "residence"
-  | "family"
-  | "future"
+  | "approach"
   | "values"
-  | "stories"
   | "people"
-  | "community";
+  | "community"
+  | "stories"
+  | "partners";
 
 export interface IllustrationSlot {
   /** Imported image URL. Leave undefined to show a labelled placeholder. */
@@ -57,12 +57,7 @@ export const illustrations: Record<IllustrationKey, IllustrationSlot> = {
     alt: "Illustration of three children eating breakfast together at a table",
     brief: "Children sharing a meal at home",
   },
-  family: {
-    src: buildingBlocks,
-    alt: "Illustration of a caregiver building a block house with two children",
-    brief: "A caregiver playing and building with children",
-  },
-  future: {
+  approach: {
     src: washingHands,
     alt: "Illustration of two children washing their hands at a row of sinks",
     brief: "Children practising everyday living skills",
@@ -86,5 +81,10 @@ export const illustrations: Record<IllustrationKey, IllustrationSlot> = {
     src: playground,
     alt: "Illustration of two children running and jumping on a playground",
     brief: "Children playing at a community playground",
+  },
+  partners: {
+    src: buildingBlocks,
+    alt: "Illustration of a caregiver building a block house with two children",
+    brief: "Building something together: working in partnership",
   },
 };

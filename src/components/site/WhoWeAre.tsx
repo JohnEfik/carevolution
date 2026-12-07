@@ -1,5 +1,6 @@
 import { Illustration } from "./Illustration";
 import { Eyebrow } from "./Eyebrow";
+import { CtaLink } from "./CtaLink";
 
 export function WhoWeAre() {
   return (
@@ -13,44 +14,51 @@ export function WhoWeAre() {
           <div data-reveal>
             <Eyebrow>Who We Are</Eyebrow>
             <h2 className="mt-5 text-4xl font-bold leading-[1.08] text-sanctuary sm:text-5xl lg:text-[3.5rem]">
-              Care Is a Human Relationship. Everyone Deserves to Belong.
+              Care is more than a service. It is a responsibility.
             </h2>
           </div>
 
           <div className="mt-8 space-y-5 text-lg text-ink/85" data-reveal>
             <p>
-              We believe care should help people feel safe, respected, heard, and included. It should make room for
-              each person&rsquo;s abilities, culture, relationships, choices, and hopes for the future.
+              CareVolution Healthcare Inc. is a Canadian organization dedicated to providing safe, supportive, and
+              person-centred residential care for children and youth.
             </p>
             <p className="text-base text-muted-foreground">
-              Finding the right care can be difficult. Families may be looking for a supportive home for a child or
-              adult with a developmental or intellectual disability, help with child and family needs, rehabilitation
-              after a major change in health, or support for an older family member. Whatever the reason, people
-              deserve clear information and care that listens before it acts.
+              We believe every child is entitled to feel safe, respected, valued, and included, regardless of their
+              circumstances or support needs.
             </p>
           </div>
 
-          <p className="mt-10 border-l-4 border-maple pl-6 font-heading text-2xl font-medium leading-snug text-ink sm:text-3xl" data-reveal>
-            CareVolution is here to help people find support that fits their lives.
-          </p>
-
           <div className="mt-10 grid gap-8 text-base text-muted-foreground sm:grid-cols-2" data-reveal-stagger>
             <p>
-              We are a Canadian healthcare and community services organization. Our areas of focus are specialized
-              residential care for children and adults, child and family services, rehabilitation and recovery, and
-              seniors&rsquo; care. Across these services, we aim to offer practical support with compassion, honesty,
-              respect, and care shaped around the individual.
+              Our approach recognizes that children are individuals with unique abilities, experiences, personalities,
+              cultures, and developmental needs. We strive to support well-being, encourage growth, and promote positive
+              relationships.
             </p>
             <div className="space-y-5">
               <p>
-                We do not assume that one approach works for everyone. We ask, listen, and work with each person and
-                family to understand their circumstances, strengths, needs, and goals.
+                We understand residential care involves more than meeting daily needs. It requires patience,
+                consistency, professionalism, and a genuine commitment to each child.
               </p>
               <p>
-                For us, care is not simply a service delivered to someone. It is a responsibility shared with them. It
-                should make everyday life safer, more fulfilling, and more connected.
+                At CareVolution, we are building an organization where children are treated with dignity, families are
+                respected, employees are supported, and community partnerships are valued.
               </p>
             </div>
+          </div>
+
+          <p
+            className="mt-10 border-l-4 border-maple pl-6 font-heading text-2xl font-medium leading-snug text-ink sm:text-3xl"
+            data-reveal
+          >
+            We are committed to providing meaningful care that recognizes the person behind the need.
+          </p>
+
+          <div className="mt-10 flex flex-wrap gap-3" data-reveal>
+            <CtaLink href="#residence">Learn About Our Children&rsquo;s Residence</CtaLink>
+            <CtaLink href="#contact" variant="secondary">
+              Connect with Our Team
+            </CtaLink>
           </div>
         </div>
       </div>

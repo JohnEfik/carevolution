@@ -6,16 +6,17 @@ import { useSmoothScroll } from "@/hooks/useSmoothScroll";
 import { Header } from "@/components/site/Header";
 import { Hero } from "@/components/site/Hero";
 import { WhoWeAre } from "@/components/site/WhoWeAre";
-import { Services } from "@/components/site/Services";
-import { Residence } from "@/components/site/Residence";
-import { FamilyServices } from "@/components/site/FamilyServices";
-import { FutureServices } from "@/components/site/FutureServices";
+import { Commitment } from "@/components/site/Commitment";
+import { VisionMission } from "@/components/site/VisionMission";
 import { Values } from "@/components/site/Values";
-import { Expectations } from "@/components/site/Expectations";
-import { Stories } from "@/components/site/Stories";
+import { Residence } from "@/components/site/Residence";
+import { Approach } from "@/components/site/Approach";
 import { People } from "@/components/site/People";
 import { Community } from "@/components/site/Community";
+import { Stories } from "@/components/site/Stories";
+import { Partnerships } from "@/components/site/Partnerships";
 import { Contact } from "@/components/site/Contact";
+import { ClosingCommitment } from "@/components/site/ClosingCommitment";
 import { Footer } from "@/components/site/Footer";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -62,17 +63,18 @@ export default function App() {
       <Header />
       <main id="main">
         <Hero />
+        <Commitment />
         <WhoWeAre />
-        <Services />
-        <Residence />
-        <FamilyServices />
-        <FutureServices />
+        <VisionMission />
         <Values />
-        <Expectations />
-        <Stories />
+        <Residence />
+        <Approach />
         <People />
         <Community />
+        <Stories />
+        <Partnerships />
         <Contact />
+        <ClosingCommitment />
       </main>
       <Footer />
     </div>

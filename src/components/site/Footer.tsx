@@ -2,13 +2,15 @@ import wordmark from "@/assets/brand/carevolution-wordmark.svg";
 
 const LINKS = [
   { href: "#who-we-are", label: "Who We Are" },
-  { href: "#residence", label: "Children\u2019s Residence" },
-  { href: "#services", label: "Our Services" },
+  { href: "#vision", label: "Vision & Mission" },
   { href: "#values", label: "ALIVE Values" },
-  { href: "#stories", label: "Our Stories" },
+  { href: "#residence", label: "Children\u2019s Residence" },
+  { href: "#approach", label: "Our Approach" },
   { href: "#people", label: "People & Culture" },
   { href: "#community", label: "Our Community" },
+  { href: "#stories", label: "Our Stories" },
   { href: "#partnerships", label: "Partnerships" },
+  { href: "#contact", label: "Contact Us" },
 ];
 
 export function Footer() {
@@ -16,9 +18,9 @@ export function Footer() {
     <footer className="bg-cream">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-8 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <img src={wordmark} alt="CareVolution Healthcare" className="h-10 w-auto" width={170} height={40} />
+          <img src={wordmark} alt="CareVolution Residence" className="h-12 w-auto" width={178} height={48} />
           <p className="mt-5 max-w-sm font-heading text-lg italic text-sanctuary">
-            Care should keep evolving. Our commitment is to make it more compassionate, respectful, and meaningful.
+            A Safe Place to Grow. A Caring Place to Belong.
           </p>
         </div>
         <nav aria-label="Footer" className="lg:col-span-4">
@@ -36,8 +38,13 @@ export function Footer() {
           <p className="font-semibold text-ink">CareVolution Healthcare Inc.</p>
           <p className="mt-2">7 Cottonwood Drive, Belleville, Ontario, Canada, K8N 0J3</p>
           <p className="mt-2">
-            <a href="tel:+14167899937" className="font-semibold text-sanctuary underline-offset-4 hover:underline">
-              416-789-9937
+            <a href="tel:+14167869937" className="font-semibold text-sanctuary underline-offset-4 hover:underline">
+              +1 416 786-9937
+            </a>
+          </p>
+          <p className="mt-1">
+            <a href="mailto:info@carevolution.ca" className="font-semibold text-sanctuary underline-offset-4 hover:underline">
+              info@carevolution.ca
             </a>
           </p>
         </div>

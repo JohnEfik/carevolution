@@ -5,11 +5,12 @@ import wordmark from "@/assets/brand/carevolution-wordmark.svg";
 
 const NAV = [
   { href: "#who-we-are", label: "Who We Are" },
-  { href: "#residence", label: "Our Residence" },
-  { href: "#services", label: "Services" },
+  { href: "#residence", label: "Residence" },
+  { href: "#approach", label: "Our Approach" },
   { href: "#values", label: "Values" },
   { href: "#people", label: "Careers" },
   { href: "#community", label: "Community" },
+  { href: "#partnerships", label: "Partnerships" },
 ];
 
 export function Header() {
@@ -44,8 +45,8 @@ export function Header() {
         Skip to content
       </a>
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-5 sm:px-8">
-        <a href="#top" className="shrink-0" aria-label="CareVolution Healthcare, back to top">
-          <img src={wordmark} alt="CareVolution Healthcare" className="h-9 w-auto sm:h-10" width={160} height={38} />
+        <a href="#top" className="shrink-0" aria-label="CareVolution Residence, back to top">
+          <img src={wordmark} alt="CareVolution Residence" className="h-10 w-auto sm:h-12" width={178} height={48} />
         </a>
 
         <nav aria-label="Main" className="hidden xl:block">

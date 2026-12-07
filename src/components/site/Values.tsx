@@ -5,31 +5,31 @@ const VALUES = [
   {
     letter: "A",
     name: "Accountability",
-    text: "We do what we say we will do. We are honest about our decisions, take responsibility when things go wrong, and work to earn the trust of the people and families we serve.",
+    text: "We keep our commitments, take responsibility for our actions, act with honesty, and work to earn the trust of clients, families, and those we serve.",
     tone: "bg-sanctuary text-white",
   },
   {
     letter: "L",
     name: "Leadership",
-    text: "Leadership means setting a good example, making thoughtful decisions, speaking up when something needs to change, and helping others provide better care.",
+    text: "We lead by example, make considered decisions, take responsibility, and encourage others to uphold the standards of care and professionalism we expect of ourselves.",
     tone: "bg-white text-ink",
   },
   {
     letter: "I",
     name: "Inclusion",
-    text: "We welcome people with different abilities, identities, cultures, and experiences. We work to remove barriers so people can take part, feel accepted, and belong.",
+    text: "We welcome clients of all backgrounds, cultures, abilities, identities, and experiences. Our goal is to ensure every client feels included, accepted, and respected.",
     tone: "bg-sage-soft text-ink",
   },
   {
     letter: "V",
     name: "Value Every Individual",
-    text: "We see the person before the need for support. We listen to their wishes, respect their rights and identity, and involve them in decisions about their own lives.",
+    text: "We see the client before the need for support. We listen, respect individual rights and identity, recognize strengths, and encourage participation in decisions appropriate to each client’s age and development.",
     tone: "bg-white text-ink",
   },
   {
     letter: "E",
     name: "Excellence",
-    text: "We keep learning and improving. We aim to provide safe, dependable, thoughtful care and to act when something can be done better.",
+    text: "We believe good care requires continuous learning and improvement. We are committed to providing safe, dependable care and strengthening our practices as opportunities arise.",
     tone: "bg-growth text-white",
   },
 ];
@@ -42,11 +42,11 @@ export function Values() {
           <div className="lg:col-span-5" data-reveal>
             <Eyebrow>Our Core Values: ALIVE</Eyebrow>
             <h2 className="mt-5 text-4xl font-bold leading-[1.08] text-sanctuary sm:text-5xl lg:text-[3.5rem]">
-              The Values We Put Into Action
+              The Values that guide how we care.
             </h2>
             <p className="mt-6 text-lg text-ink/85">
-              Our ALIVE values are a promise about how we will work: with responsibility, thoughtful leadership,
-              inclusion, respect for each person, and a commitment to doing things well.
+              Our values shape how we make decisions, treat people, deliver services, and work together. ALIVE is the
+              foundation of our culture and our commitment to care.
             </p>
             <Illustration name="values" shape="soft" tint="cream" className="mt-10 hidden aspect-[5/4] w-full lg:block" />
           </div>
@@ -77,7 +77,7 @@ export function Values() {
         </div>
 
         <p className="mt-20 text-center font-heading text-2xl font-medium text-sanctuary sm:text-3xl" data-reveal>
-          Our values are visible in what we do every day, not only in what we say.
+          Our values are reflected in our daily actions, not just our words.
         </p>
       </div>
     </section>

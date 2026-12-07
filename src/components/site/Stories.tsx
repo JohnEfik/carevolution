@@ -1,4 +1,4 @@
-import { HandHeart, Home, Sprout, UsersRound } from "lucide-react";
+import { HandHeart, Home, Sprout, Star, UsersRound } from "lucide-react";
 import { Illustration } from "./Illustration";
 import { Eyebrow } from "./Eyebrow";
 
@@ -6,22 +6,27 @@ const THEMES = [
   {
     icon: Home,
     title: "A Place to Belong",
-    text: "A supportive environment can make a meaningful difference in someone\u2019s life. We believe everyone deserves a place where they feel welcomed, respected, and accepted.",
+    text: "Every child deserves to feel welcomed, accepted, and valued. We believe a supportive home fosters security, confidence, and a sense of belonging in children.",
   },
   {
-    icon: Sprout,
-    title: "Every Ability Has Value",
-    text: "We recognize that every individual has strengths, abilities, and potential. Our approach focuses on recognizing those strengths and supporting people to participate meaningfully in everyday life.",
-  },
-  {
-    icon: HandHeart,
-    title: "The Strength of Families and Caregivers",
-    text: "Families and caregivers play an important role in the lives of the people they support. We value their experiences, recognize their contributions, and believe in the importance of collaborative care.",
+    icon: Star,
+    title: "Every Child Has Potential",
+    text: "We recognize that each child has unique strengths, abilities, interests, and growth opportunities.",
   },
   {
     icon: UsersRound,
-    title: "Stronger Together",
-    text: "Communities become stronger when individuals are included and supported. We believe meaningful connections, shared responsibility, and community participation contribute to better experiences and outcomes.",
+    title: "Relationships Make a Difference",
+    text: "Positive relationships built on trust, consistency, and respect contribute to children’s confidence, development, and well-being.",
+  },
+  {
+    icon: HandHeart,
+    title: "Families Matter",
+    text: "We recognize the importance of family relationships and caregivers’ experiences. Where appropriate, we value their involvement and contributions to children’s lives.",
+  },
+  {
+    icon: Sprout,
+    title: "Growing Together",
+    text: "We believe meaningful experiences, learning opportunities, and positive community connections help children build confidence and realize their potential.",
   },
 ];
 
@@ -33,17 +38,17 @@ export function Stories() {
           <div className="lg:col-span-7" data-reveal>
             <Eyebrow>Our Stories</Eyebrow>
             <h2 className="mt-5 text-4xl font-bold leading-[1.08] text-sanctuary sm:text-5xl lg:text-[3.5rem]">
-              Care Begins When We Take Time to Hear Someone&rsquo;s Story.
+              Every Child Has a Story. Every Story Matters.
             </h2>
             <div className="mt-6 space-y-4 text-lg text-ink/85">
-              <p>
-                Every person has a story: the people they love, the experiences that shaped them, the things they enjoy,
-                and the hopes they carry.
+              <p>Every child has unique experiences, interests, abilities, and hopes for the future.</p>
+              <p className="text-base text-muted-foreground">
+                At CareVolution, we believe meaningful care begins with understanding each child as an individual, not
+                just the circumstances that brought them into residential care.
               </p>
               <p className="text-base text-muted-foreground">
-                We believe care becomes more meaningful when we take time to know the person, not just the reason they
-                need support. Our commitment is to create environments where individuals and families can experience
-                support, dignity, connection, and a sense of belonging.
+                We are committed to creating an environment where children feel heard, recognized, encouraged, and
+                supported as they discover their potential.
               </p>
             </div>
           </div>
@@ -52,12 +57,12 @@ export function Stories() {
           </div>
         </div>
 
-        <ul className="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-4" data-reveal-stagger>
+        <ul className="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-6" data-reveal-stagger>
           {THEMES.map((theme, i) => (
             <li
               key={theme.title}
               className={`rounded-[2rem] border border-border bg-cream p-7 transition-shadow duration-300 hover:shadow-[0_18px_40px_-24px_rgba(20,40,74,0.4)] ${
-                i % 2 === 1 ? "lg:mt-10" : ""
+                i < 3 ? "lg:col-span-2" : "lg:col-span-3"
               }`}
             >
               <span className="flex size-12 items-center justify-center rounded-full bg-sage-soft text-growth">
@@ -69,28 +74,20 @@ export function Stories() {
           ))}
         </ul>
 
-        <div className="mt-16 grid gap-8 rounded-[2rem] bg-sanctuary p-8 text-white sm:p-10 lg:grid-cols-12 lg:items-center" data-reveal>
-          <div className="lg:col-span-8">
-            <h3 className="text-3xl font-bold">Share Your Story</h3>
-            <p className="mt-3 text-base text-white/85">
-              We value the voices and experiences of individuals, families, caregivers, employees, and community members.
-              If you would like to share your experience with CareVolution, we welcome you to connect with us.
+        <div className="mt-16 grid gap-6 rounded-[2rem] bg-sanctuary p-8 text-white sm:p-10 lg:grid-cols-12 lg:gap-10" data-reveal>
+          <h3 className="text-3xl font-bold lg:col-span-4">Sharing Our Stories</h3>
+          <div className="space-y-3 text-base text-white/85 lg:col-span-8">
+            <p>We value the experiences and voices of children, families, employees, and community members.</p>
+            <p>
+              As our residence grows, we look forward to sharing updates, community initiatives, and stories that reflect
+              our commitment to children&rsquo;s well-being.
+            </p>
+            <p className="border-t border-white/20 pt-4 text-sm text-white/75">
+              We will share personal stories, photographs, or testimonials only with proper consent and privacy
+              protections.
             </p>
           </div>
-          <div className="lg:col-span-4 lg:text-right">
-            <a
-              href="#contact"
-              className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 font-semibold text-sanctuary transition-colors hover:bg-cream"
-            >
-              Share your story
-            </a>
-          </div>
         </div>
-        <p className="mt-6 max-w-4xl text-sm text-muted-foreground">
-          Stories and testimonials published on this website will be based on genuine experiences and shared only with
-          appropriate informed consent and privacy protections. The themes above are illustrative statements of our
-          organizational commitments, not actual client testimonials.
-        </p>
       </div>
     </section>
   );
