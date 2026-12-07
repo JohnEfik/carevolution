@@ -1,20 +1,23 @@
-# CareVolution Healthcare Inc. — Website
+# CareVolution Healthcare: Landing Page
 
-Landing page for CareVolution Healthcare Inc., Belleville, Ontario.
+Landing page for CareVolution Healthcare Inc. and the CareVolution Children's Residence (ages 0–17), 7 Cottonwood Drive, Belleville, Ontario.
 
-*Driven by Values. United by Care. Committed to Excellence.*
+## Stack
 
-## Structure
+Vite + React + TypeScript, Tailwind CSS v4, shadcn/ui, React Bits (SplitText), GSAP (`@gsap/react`) and Lenis smooth scroll. Icons: Lucide. Fonts: Bespoke Serif (headings, Fontshare) and Manrope (body, Google Fonts).
 
-- `index.html` — page markup and content
-- `styles.css` — brand styles (Sanctuary Blue, Maple Vital Red, Growth Sage, Warm Beige; Bespoke Serif + Manrope)
-- `main.js` — mobile nav, service tabs, scroll reveals
-- `assets/` — wordmark and icon SVGs
+## Run locally
 
-No build step: open `index.html` in a browser, or serve the folder with any static host (GitHub Pages, Cloudflare Pages, Netlify).
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # production build in dist/
+```
 
-## Before launch
+## Illustrations
 
-- The contact form posts to FormSubmit; approve the one-time activation email sent to info@carevolution.ca after the first submission.
-- Photos are free-licence Unsplash images loaded from Unsplash's CDN; replace with downloaded copies or approved CareVolution photography.
-- Add the Privacy Policy, Terms of Use and Accessibility pages linked in the footer.
+The site uses illustrations only (no photographs), all on the theme of children and youth. They are scenes cut from one Magnific (Freepik) stock vector set by macrovector, saved as transparent WebP in `src/assets/illustrations/`. Each slot (with alt text) is listed in `src/content/illustrations.ts`. The set is free-licence Freepik content, so keep the "Illustrations designed by macrovector / Freepik" credit in the footer.
+
+## Contact form
+
+The form posts to FormSubmit (`src/components/site/Contact.tsx`). Confirm the receiving address before launch.
