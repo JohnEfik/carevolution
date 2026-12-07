@@ -1,6 +1,6 @@
 # CareVolution Healthcare: Landing Page
 
-Landing page for CareVolution Healthcare Inc. and the CareVolution Children's Residence (ages 0–17), 7 Cottonwood Drive, Belleville, Ontario.
+Landing page for CareVolution Healthcare Inc. and the CareVolution Children's Residence (ages 6–17), 7 Cottonwood Drive, Belleville, Ontario.
 
 ## Stack
 

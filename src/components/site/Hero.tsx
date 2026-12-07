@@ -1,4 +1,4 @@
-import { Home, MapPin } from "lucide-react";
+import { Home, MapPin, Users } from "lucide-react";
 import SplitText from "@/components/SplitText";
 import { Illustration } from "./Illustration";
 import { CtaLink } from "./CtaLink";
@@ -60,6 +60,9 @@ export function Hero() {
             </p>
             <ul className="mt-3 space-y-1.5 text-sm text-ink/80">
               <li className="flex items-center gap-2">
+                <Users className="size-4 shrink-0 text-sanctuary" aria-hidden /> Children and youth aged 6&ndash;17
+              </li>
+              <li className="flex items-center gap-2">
                 <Home className="size-4 shrink-0 text-sanctuary" aria-hidden /> 7 Cottonwood Drive
               </li>
               <li className="flex items-center gap-2">
@@ -74,7 +77,7 @@ export function Hero() {
         <div className="mx-auto grid max-w-7xl gap-6 px-5 py-10 sm:px-8 md:grid-cols-2 md:gap-12" data-reveal>
           <p className="text-base text-ink/85">
             Our Children&rsquo;s Residence in Belleville, Ontario, will provide care for children and youth aged
-            0&ndash;17. We are committed to creating a caring, structured, and supportive home that recognizes each
+            6&ndash;17. We are committed to creating a caring, structured, and supportive home that recognizes each
             child&rsquo;s needs, abilities, identity, culture, and potential.
           </p>
           <p className="font-heading text-xl italic leading-snug text-sanctuary sm:text-2xl">
